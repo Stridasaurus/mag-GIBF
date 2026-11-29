@@ -17,16 +17,8 @@ this page says so.
 
 ## Credit
 
-Strider Settgast planned and led the research and did most of the implementation.
-Shane Gilbertie assisted: he collected references, helped identify bottlenecks, and
-carried out one or two implementation steps Strider assigned with explicit
-instructions, including the Card A Tier 2 run recorded in
-[`ROADMAP.md`](ROADMAP.md) §8 (2026-07-12); the contribution that most affected the
-method was his being first to point out Fukushima's theorem, that the curl-free
-current and its field-aligned current produce no magnetic field on the ground
-(Fukushima 1976; Amm 1997).
+Advised by Dr. Paul Martin. Contributors: Shane Gilbertie, Elijah Mason, James Hamilton (early simulation work).
 
-- **Dr. Paul Martin** — research advisor.
 - The ground-field kernel is the [`secsy`](https://github.com/klaundal/secsy) library
   (Karl Laundal and coauthors), pinned as a submodule at commit `6f699cb`
   ([`results/V_kernel_validation/manifest.json`](results/V_kernel_validation/manifest.json)).

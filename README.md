@@ -17,12 +17,16 @@ this page says so.
 
 ## Credit
 
-- **Strider Settgast** — the research, the pre-registered decision rules, and this record.
+Strider Settgast planned and led the research and did most of the implementation.
+Shane Gilbertie assisted: he collected references, helped identify bottlenecks, and
+carried out one or two implementation steps Strider assigned with explicit
+instructions, including the Card A Tier 2 run recorded in
+[`ROADMAP.md`](ROADMAP.md) §8 (2026-07-12); the contribution that most affected the
+method was his being first to point out Fukushima's theorem, that the curl-free
+current and its field-aligned current produce no magnetic field on the ground
+(Fukushima 1976; Amm 1997).
+
 - **Dr. Paul Martin** — research advisor.
-- **Shane Gilbertie** executed Card A Tier 2 (the field-line-resonance run reported
-  below) from a design and an adjudication rule that had already been fixed. That work
-  is pull request #1, merged. The execution credit is the one already recorded in
-  [`ROADMAP.md`](ROADMAP.md) §8 (2026-07-12) and §9.
 - The ground-field kernel is the [`secsy`](https://github.com/klaundal/secsy) library
   (Karl Laundal and coauthors), pinned as a submodule at commit `6f699cb`
   ([`results/V_kernel_validation/manifest.json`](results/V_kernel_validation/manifest.json)).

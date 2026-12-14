@@ -7,10 +7,13 @@ authors:
     given-names: Strider
   - family-names: Gilbertie
     given-names: Shane
-  - family-names: Hamilton
-    given-names: James
   - family-names: Mason
     given-names: Elijah
+  - family-names: Hamilton
+    given-names: James
+  - family-names: Martin
+    given-names: Paul
+    affiliation: Florida Institute of Technology
 repository-code: "https://github.com/Stridasaurus/mag-GIBF"
 license: GPL-3.0
 keywords:

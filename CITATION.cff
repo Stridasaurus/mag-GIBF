@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "mag-GIBF: a pre-registered test of generalized inverse beamforming for ground magnetometer arrays"
+type: software
+authors:
+  - family-names: Settgast
+    given-names: Strider
+  - family-names: Gilbertie
+    given-names: Shane
+  - family-names: Mason
+    given-names: Elijah
+  - family-names: Hamilton
+    given-names: James
+  - family-names: Martin
+    given-names: Paul
+    affiliation: Florida Institute of Technology
+repository-code: "https://github.com/Stridasaurus/mag-GIBF"
+license: GPL-3.0
+keywords:
+  - generalized inverse beamforming
+  - spherical elementary current systems
+  - ionospheric currents
+  - ground magnetometers
+  - pre-registration
+references:
+  - type: software
+    title: secsy
+    authors:
+      - family-names: Laundal
+        given-names: Karl
+      - family-names: Hovland
+        given-names: Amalie
+      - family-names: Hatch
+        given-names: Spencer
+      - family-names: Reistad
+        given-names: Jone
+      - family-names: Walker
+        given-names: Simon
+      - family-names: Ohma
+        given-names: Anders
+      - family-names: Madelaire
+        given-names: Michael
+      - family-names: Smith
+        given-names: Ashley
+    doi: 10.5281/zenodo.5962562

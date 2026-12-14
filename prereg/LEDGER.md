@@ -49,7 +49,7 @@ the promised table or figure does not); **PARTIAL** (run smaller than specified)
 
 | ID | Source | Item | Status |
 |---|---|---|---|
-| L40 | ROADMAP §5-D2, §4 | Reading of the D2 outcome map and application of the kill clause | **DONE** 2026-10-18 by Strider: per-mode inversion lost; paper basis is frozen SPEC + §S.17 (recorded ROADMAP §8 2026-12-14). Evidence table: L29 |
+| L40 | ROADMAP §5-D2, §4 | Reading of the D2 outcome map and application of the kill clause | D2 reading **DONE** 2026-10-18 by Strider: per-mode inversion lost; paper basis is frozen SPEC + §S.17 (recorded ROADMAP §8 2026-12-14). Kill clause **NOT APPLIED**: no record of it in the repo, its history, the vault or the project chats (searched 2026-12-14). Evidence table: L29 |
 | L41 | ROADMAP §4.4 | `DECISION_MEMO.md` | **STRIDER**: he decides whether it is a research record or his own writing; not created |
 | L42 | ROADMAP §4, §7 | Which downstream stub to expand into Manifesto #2 | **STRIDER** |
 | L43 | ROADMAP §4.5 | The paper | **STRIDER**, outside this repo |

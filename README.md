@@ -17,7 +17,8 @@ Undergraduate research at Florida Institute of Technology, advised by Dr. Paul M
 
 ## Result
 
-The research phase is complete. GIBF did not beat the baseline.
+The experiments are complete and their results are sealed. GIBF did not beat the
+baseline. A methods paper is in preparation.
 
 1. **The phase signal reaches the ground (H-A holds).** Field-line resonances give
    neighbouring sources a relative phase. That phase survives into the cross-spectral
@@ -26,8 +27,9 @@ The research phase is complete. GIBF did not beat the baseline.
 2. **Per-mode inversion lost to a joint inversion of the same modes.** The pre-registered
    win rule for GIBF was not met. The mirrored loss rule was met at the out-of-phase null
    (φ = 180°). The misspecification cell (B6a), the one place a per-mode advantage had a
-   principled mechanism, did not meet its rule either. Strider made the D2 call on
-   2026-10-18: per-mode inversion is not retained, and the paper reports this outcome.
+   principled mechanism, did not meet its rule either. The decision under these rules
+   (D2) was made on 2026-10-18: per-mode inversion lost, and the paper reports that
+   outcome.
 
 ![Separation success for GIBF and MMV-L1 at 63, 127 and 190 km source separation](docs/figures/readme_psep_vs_separation.png)
 
@@ -54,10 +56,12 @@ The full rule-by-rule table, with confidence intervals, is in
   adjudicates nothing) are hash-sealed. [`tests/test_seal.py`](tests/test_seal.py) fails
   if a sealed file changes.
 - **Reproducible from seeds.** [`seal/verify_reproducibility.py`](seal/verify_reproducibility.py)
-  regenerates sealed arrays from the pinned seeds.
+  regenerates the first trials of selected sealed cells from the pinned seeds and
+  compares them with the saved arrays.
 - **Kernel validation.** Gate V checks that the pinned
   [`secsy`](https://github.com/klaundal/secsy) kernel reproduces the Fukushima theorem
-  (curl-free SECS give zero ground field) to machine precision.
+  (a curl-free current with its radial field-aligned currents gives zero magnetic field
+  on the ground) to machine precision.
 
 ## Reproduce
 
@@ -71,14 +75,15 @@ pip install -e ./secsy
 
 python -m pytest -q                                   # test gate, including the seal
 python viability-test/gateV_kernel_validation.py     # prints GATE V: PASS
-python seal/verify_reproducibility.py                 # regenerate sealed arrays from seeds
+python seal/verify_reproducibility.py                 # regenerate sealed trials from seeds
 python docs/figures/make_readme_figure.py             # the figure above
 ```
 
 `gateV_kernel_validation.py` rewrites `results/V_kernel_validation/`. Run
-`git checkout results/V_kernel_validation` afterwards. A few bit-identity tests can
-differ in the last bit on a different BLAS; that is a floating-point difference, not a
-failed reproduction. Environment notes are in
+`git checkout results/V_kernel_validation` afterwards. On a different platform or
+BLAS library, a few exact (bit-identity) comparisons can differ in the last bits while
+the tolerance comparisons pass; that is floating-point rounding, not a failed
+reproduction. Environment notes are in
 [`docs/research-record.md`](docs/research-record.md#environment).
 
 ## Citation
@@ -90,8 +95,8 @@ ground-field kernel is `secsy` (Laundal and coauthors, software DOI
 
 ## Credit
 
-Advised by Dr. Paul Martin. Contributors: Shane Gilbertie (executed Card A Tier 2),
-Elijah Mason, and James Hamilton (early simulation work).
+Advised by Dr. Paul Martin. Research team: Shane Gilbertie (ran the Experiment A
+Tier 2 simulations), Elijah Mason, and James Hamilton (early simulation work).
 
 ## Repository guide
 

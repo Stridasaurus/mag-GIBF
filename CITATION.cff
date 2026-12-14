@@ -5,6 +5,12 @@ type: software
 authors:
   - family-names: Settgast
     given-names: Strider
+  - family-names: Gilbertie
+    given-names: Shane
+  - family-names: Hamilton
+    given-names: James
+  - family-names: Mason
+    given-names: Elijah
 repository-code: "https://github.com/Stridasaurus/mag-GIBF"
 license: GPL-3.0
 keywords:
@@ -18,5 +24,19 @@ references:
     title: secsy
     authors:
       - family-names: Laundal
-        given-names: Karl M.
+        given-names: Karl
+      - family-names: Hovland
+        given-names: Amalie
+      - family-names: Hatch
+        given-names: Spencer
+      - family-names: Reistad
+        given-names: Jone
+      - family-names: Walker
+        given-names: Simon
+      - family-names: Ohma
+        given-names: Anders
+      - family-names: Madelaire
+        given-names: Michael
+      - family-names: Smith
+        given-names: Ashley
     doi: 10.5281/zenodo.5962562

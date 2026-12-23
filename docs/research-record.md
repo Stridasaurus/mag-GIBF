@@ -277,13 +277,12 @@ git clone --recurse-submodules https://github.com/Stridasaurus/mag-GIBF.git
 cd mag-GIBF
 git submodule update --init --recursive   # if the clone omitted submodules
 
-conda create -n mhd-env python=3.11 numpy scipy matplotlib pytest -y
-conda activate mhd-env
-pip install -e ./secsy
+uv sync
 ```
 
-The environment name `mhd-env` is what [`.envrc`](../.envrc) expects. With `direnv`,
-`direnv allow` once activates it. The file is written for macOS and Windows paths.
+[uv](https://docs.astral.sh/uv/) makes `.venv` from `uv.lock`, with the same versions on
+macOS, Windows and Linux. Code comments that name `mhd-env` mean the conda environment
+used before.
 
 ### Checks
 
@@ -293,8 +292,8 @@ The installed `secsy` revision needs to be the SHA in
 [`results/V_kernel_validation/manifest.json`](../results/V_kernel_validation/manifest.json).
 
 ```bash
-conda run -n mhd-env python -m pytest -q
-conda run -n mhd-env python viability-test/gateV_kernel_validation.py
+uv run python -m pytest -q
+uv run python viability-test/gateV_kernel_validation.py
 ```
 
 `pytest.ini` keeps collection inside `tests/`. Without it, a bare `pytest` also

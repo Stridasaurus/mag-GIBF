@@ -69,15 +69,15 @@ The full rule-by-rule table, with confidence intervals, is in
 git clone --recurse-submodules https://github.com/Stridasaurus/mag-GIBF.git
 cd mag-GIBF
 
-conda create -n mhd-env python=3.11 numpy scipy matplotlib pytest -y
-conda activate mhd-env
-pip install -e ./secsy
+uv sync                                                  # makes .venv from uv.lock
 
-python -m pytest -q                                   # test gate, including the seal
-python viability-test/gateV_kernel_validation.py     # prints GATE V: PASS
-python seal/verify_reproducibility.py                 # regenerate sealed trials from seeds
-python docs/figures/make_readme_figure.py             # the figure above
+uv run python -m pytest -q                               # test gate, including the seal
+uv run python viability-test/gateV_kernel_validation.py  # prints GATE V: PASS
+uv run python seal/verify_reproducibility.py             # regenerate sealed trials from seeds
+uv run python docs/figures/make_readme_figure.py         # the figure above
 ```
+
+This needs [uv](https://docs.astral.sh/uv/) and runs on macOS, Windows and Linux.
 
 `gateV_kernel_validation.py` rewrites `results/V_kernel_validation/`. Run
 `git checkout results/V_kernel_validation` afterwards. On a different platform or

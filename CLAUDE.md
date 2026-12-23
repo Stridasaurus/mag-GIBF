@@ -20,10 +20,9 @@ Guidance for Claude Code working in this repo. The research *state* lives in the
 ## Environment & verification
 
 ```bash
-conda activate mhd-env          # python 3.11; if absent, see README
-pip install -e ./secsy          # secsy submodule is load-bearing, editable-installed
-python -m pytest -q             # the gate — run it and report the result for this checkout
-python viability-test/gateV_kernel_validation.py   # -> GATE V: PASS
+uv sync                         # Python 3.11, with the secsy submodule editable-installed
+uv run python -m pytest -q      # the gate — run it and report the result for this checkout
+uv run python viability-test/gateV_kernel_validation.py   # -> GATE V: PASS
 ```
 
 `secsy` is a git submodule and is load-bearing (SECS field kernels). Clone with
